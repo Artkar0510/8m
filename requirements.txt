@@ -1,0 +1,6 @@
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29,<1.0
+pydantic-settings>=2.2,<3.0
+confluent-kafka>=2.4,<3.0
+clickhouse-connect>=0.8,<1.0
+lz4>=4.3,<5.0
